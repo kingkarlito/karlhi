@@ -1,0 +1,13 @@
+build/
+*.o
+*.exe
+*.out
+*.pdb
+*.ilk
+*.exp
+*.lib
+.vs/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
